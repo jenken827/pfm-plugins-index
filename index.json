@@ -1,5 +1,5 @@
 {
-  "seq": 8,
+  "seq": 9,
   "plugins": [
     {
       "name": "pfm-plugin-downloader-aria2",
@@ -305,61 +305,61 @@
       "name": "pfm-plugin-driver-yun139",
       "kind": "driver",
       "driver_id": "yun139",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "abi_version": 1,
       "platform": "darwin-amd64",
-      "url": "https://github.com/jenken827/pfm-plugin-driver-yun139/releases/download/v1.0.0/pfm-plugin-driver-yun139-1.0.0-darwin-amd64.tar.gz",
-      "sha256": "a8a640f5bc0f06146c1fdeb5b20517a96fb1a68f3190a1c13dcd2cb6b4a11cf1",
+      "url": "https://github.com/jenken827/pfm-plugin-driver-yun139/releases/download/v1.0.1/pfm-plugin-driver-yun139-1.0.1-darwin-amd64.tar.gz",
+      "sha256": "6c462a7e622226f7753830c4fead358301b5c12a8f7883617f8a0395f319ea1c",
       "min_pfm_version": "",
-      "released_at": "2026-10-29T05:13:16Z"
+      "released_at": "2026-12-18T08:17:39Z"
     },
     {
       "name": "pfm-plugin-driver-yun139",
       "kind": "driver",
       "driver_id": "yun139",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "abi_version": 1,
       "platform": "darwin-arm64",
-      "url": "https://github.com/jenken827/pfm-plugin-driver-yun139/releases/download/v1.0.0/pfm-plugin-driver-yun139-1.0.0-darwin-arm64.tar.gz",
-      "sha256": "e57341bc07e193ba21aadb5a7d11fa94fe7d0c90132d7e2731545ec197a04937",
+      "url": "https://github.com/jenken827/pfm-plugin-driver-yun139/releases/download/v1.0.1/pfm-plugin-driver-yun139-1.0.1-darwin-arm64.tar.gz",
+      "sha256": "06751ae307310d66c9127d244f84bd86e97ecd8dab1ff1ce3391fcacf7fe6e4b",
       "min_pfm_version": "",
-      "released_at": "2026-10-29T05:13:16Z"
+      "released_at": "2026-12-18T08:17:39Z"
     },
     {
       "name": "pfm-plugin-driver-yun139",
       "kind": "driver",
       "driver_id": "yun139",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "abi_version": 1,
       "platform": "linux-amd64",
-      "url": "https://github.com/jenken827/pfm-plugin-driver-yun139/releases/download/v1.0.0/pfm-plugin-driver-yun139-1.0.0-linux-amd64.tar.gz",
-      "sha256": "98c5edbb584de79fac6ac679af56146f25951cd24597b5bf2fad8375f80ef5e0",
+      "url": "https://github.com/jenken827/pfm-plugin-driver-yun139/releases/download/v1.0.1/pfm-plugin-driver-yun139-1.0.1-linux-amd64.tar.gz",
+      "sha256": "7a038cd5554cffde696cd653d2c45c730feef18dec4b2e38e77fa528ec1feb22",
       "min_pfm_version": "",
-      "released_at": "2026-10-29T05:13:16Z"
+      "released_at": "2026-12-18T08:17:39Z"
     },
     {
       "name": "pfm-plugin-driver-yun139",
       "kind": "driver",
       "driver_id": "yun139",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "abi_version": 1,
       "platform": "linux-arm64",
-      "url": "https://github.com/jenken827/pfm-plugin-driver-yun139/releases/download/v1.0.0/pfm-plugin-driver-yun139-1.0.0-linux-arm64.tar.gz",
-      "sha256": "8ae7a855c6138af437c3d041bb62a610b4b20c5aaed9dfa7934a79331de2be0a",
+      "url": "https://github.com/jenken827/pfm-plugin-driver-yun139/releases/download/v1.0.1/pfm-plugin-driver-yun139-1.0.1-linux-arm64.tar.gz",
+      "sha256": "3cd8c9bd1c523cbc3b8f58c50f958b1642912ecd99cc0d79bc839ca9d0345259",
       "min_pfm_version": "",
-      "released_at": "2026-10-29T05:13:16Z"
+      "released_at": "2026-12-18T08:17:39Z"
     },
     {
       "name": "pfm-plugin-driver-yun139",
       "kind": "driver",
       "driver_id": "yun139",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "abi_version": 1,
       "platform": "windows-amd64",
-      "url": "https://github.com/jenken827/pfm-plugin-driver-yun139/releases/download/v1.0.0/pfm-plugin-driver-yun139-1.0.0-windows-amd64.tar.gz",
-      "sha256": "1eb60d1d5106c7f67229bf508d0428fedbcff836d5c14f6999d921a72e3c4315",
+      "url": "https://github.com/jenken827/pfm-plugin-driver-yun139/releases/download/v1.0.1/pfm-plugin-driver-yun139-1.0.1-windows-amd64.tar.gz",
+      "sha256": "82e2fcae96212cf92ddb4620856e7c096ff9020e81257587fb233f6434bfb2a8",
       "min_pfm_version": "",
-      "released_at": "2026-10-29T05:13:16Z"
+      "released_at": "2026-12-18T08:17:39Z"
     }
   ]
 }
